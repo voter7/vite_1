@@ -25,7 +25,6 @@ function App() {
       <div className="date">
            {new Date().getFullYear()}   {/* декларативный */}
       </div>
-     
     </>
   )
 }
