@@ -38,6 +38,7 @@ function App() {
         `count is ${count}`
       )
     ),
+
     // текущий год
     React.createElement(
       'div',
